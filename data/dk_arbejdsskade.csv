@@ -1,5 +1,5 @@
 selskab,hensaettelse_mio,valuta,periode,kommentar
-Tryg,1200,DKK,Q2 2026,Hensættelse på erhvervssegmentet efter Højesteretsdommen.
-Alm. Brand,700,DKK,Q2 2026,"Engangsstyrkelse af reserverne; gav en combined ratio på 101,7 i kvartalet."
-Gjensidige,419,NOK,Q2 2026,Negativ resultateffekt efter frigivelse af reserver; selskabets bedste skøn.
-If (Sampo),,DKK,Q3 2026,Ingen særskilt hensættelse oplyst. I Q3 er reserven for ikke-anmeldte skader fordelt om på skadeår uden at ændre størrelsen; selskabet følger arbejdsskadeudviklingen tæt. Det meste af porteføljen fornyes 1. januar.
+Tryg,1200,DKK,Q2 2026,"Hensættelse på erhvervssegmentet efter Højesteretsdommen. Har hævet priserne på arbejdsskadeforsikring (Børsen via Building Supply, sep. 2026)."
+Alm. Brand,700,DKK,Q2 2026,"Engangsstyrkelse af reserverne; gav en combined ratio på 101,7 i kvartalet. Har varslet prisstigninger på arbejdsskadeforsikring (Børsen via Building Supply, sep. 2026)."
+Gjensidige,419,NOK,Q2 2026,"Negativ resultateffekt efter frigivelse af reserver; selskabets bedste skøn. Har varslet prisstigninger på arbejdsskadeforsikring (Børsen via Building Supply, sep. 2026)."
+If (Sampo),,DKK,Q3 2026,"Ingen særskilt hensættelse oplyst. I Q3 er reserven for ikke-anmeldte skader fordelt om på skadeår uden at ændre størrelsen; selskabet følger arbejdsskadeudviklingen tæt. Det meste af porteføljen fornyes 1. januar. Har over for mæglerne varslet prisstigninger på over 20 % på arbejdsskadeforsikring til erhverv med henvisning til den udvidede dækning efter dommen (InsideForsikring, 18.9.2026)."

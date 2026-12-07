@@ -18,9 +18,9 @@
     },
     "dk_arbejdsskade": {
       "titel": "Arbejdsskade efter Højesteret",
-      "beskrivelse": "Selskabernes hensættelser efter Højesterets dom af 28. april 2026, der sænkede tærsklen for erhvervsevnetab fra 15 % til 5 %. Fra Tryg, Alm. Brand, Gjensidige (via Økonomisk Ugebrev) og Sampo (inkl. Sampos Q3-telefonkonference).",
+      "beskrivelse": "Selskabernes hensættelser efter Højesterets dom af 28. april 2026, der sænkede tærsklen for erhvervsevnetab fra 15 % til 5 %. Fra Tryg, Alm. Brand, Gjensidige (via Økonomisk Ugebrev) og Sampo (inkl. Sampos Q3-telefonkonference). Varslede prisstigninger på arbejdsskadeforsikring fra InsideForsikring og Building Supply (med Børsen som kilde).",
       "fil": "data/dk_arbejdsskade.csv",
-      "opdateret": "2026-11-09",
+      "opdateret": "2026-12-07",
       "af": "Claude, fra selskabernes regnskaber",
       "opdateres": "Kvartalsvis"
     },
@@ -148,7 +148,7 @@
       "titel": "Markedshændelser",
       "beskrivelse": "Udvalgte hændelser i 2025–2026, der påvirker priser og vilkår på det danske erhvervsforsikringsmarked, med kilde og link. Samlet af Claude fra selskabsmeddelelser, Marsh, Finanstilsynet, Kromann Reumert, Forsikring & Pension, selskabernes pressemeddelelser via Via Ritzau og fagmediet Reinsurance News.",
       "fil": "data/haendelser.json",
-      "opdateret": "2026-11-30",
+      "opdateret": "2026-12-07",
       "af": "Claude",
       "opdateres": "Løbende"
     }
